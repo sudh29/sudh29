@@ -8,6 +8,16 @@
 
 ## 🚀 Featured Projects
 
+### 🎵 [Liber Music Player](https://community.obsidian.md/plugins/liber-music-player)
+
+An offline-first music player for **Obsidian** with synced lyrics and playlists, on desktop, Android, and iPad. [View code](https://github.com/sudh29/liber_music)
+
+- Incremental rescan of 2,000 tracks: **~18.5 s → under 40 ms**
+- **691 tests**, 98% line coverage
+- Forked from [TracingOrigins/obsidian-music-player-plugin](https://github.com/TracingOrigins/obsidian-music-player-plugin) and substantially rebuilt
+
+<a href="https://github.com/sudh29/liber_music"><img src="https://raw.githubusercontent.com/sudh29/liber_music/main/images/desktop.png" alt="Liber Music Player on desktop" width="600"></a>
+
 ### 🏭 [Liber Content Factory](https://github.com/sudh29/liber_content_factory_system) · 🚧 In progress
 
 A reusable multi-agent content pipeline on **Google ADK** and **Gemini 2.5 Flash**, with a generate → critique loop, guardrails, and human-in-the-loop review in a React dashboard. Built as a Google × Kaggle AI Agents capstone. [▶ Video walkthrough](https://www.youtube.com/watch?v=iAzrd1AmMMg)
@@ -19,16 +29,6 @@ flowchart LR
     V -- "revise (max 3)" --> G
     V -- pass --> O["Format → Media → Publish"]
 ```
-
-### 🎵 [Liber Music Player](https://community.obsidian.md/plugins/liber-music-player)
-
-An offline-first music player for **Obsidian** with synced lyrics and playlists, on desktop, Android, and iPad. [View code](https://github.com/sudh29/liber_music)
-
-- Incremental rescan of 2,000 tracks: **~18.5 s → under 40 ms**
-- **691 tests**, 98% line coverage
-- Forked from [TracingOrigins/obsidian-music-player-plugin](https://github.com/TracingOrigins/obsidian-music-player-plugin) and substantially rebuilt
-
-<a href="https://github.com/sudh29/liber_music"><img src="https://raw.githubusercontent.com/sudh29/liber_music/main/images/desktop.png" alt="Liber Music Player on desktop" width="800"></a>
 
 ### 🌐 Live Apps
 
