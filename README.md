@@ -1,73 +1,82 @@
 # 👋 Hi, I'm Sudhanshu Chaudhary
 
-I'm a **Technical Lead and Software Engineer** with 7+ years of experience building AI-powered and full-stack solutions across healthcare, telecom, and manufacturing domains.
+**AI Engineer · Backend & Systems Architect.** I build multi-agent and RAG systems at work, and my own tools and apps outside it.
 
-I specialize in **Python**, **FastAPI**, **Data Engineering**, and **Machine Learning**, and I enjoy architecting scalable platforms, automating manual workflows, and solving real-world challenges with code.
-
----
-
-## 👨‍💻 Where I've Worked
-
-### 🔹 **Technical Lead @ Jorie AI** (Jul 2024 – Present)
-- Leading the design and development of a cutting-edge healthcare automation platform that improves revenue cycle processes and eliminates 70%+ of manual work.
-- Built a Retrieval-Augmented Generation (RAG) pipeline using OCR, Azure Vision, OpenAI, and Ollama LLMs to extract structured data from unstructured sources like PDFs and images.
-- Developed containerized solutions using **Python**, **Selenium**, **Docker**, and deployed scalable data services for hospitals and insurance providers.
-- Achieved 80% automation efficiency gains using multithreading/multiprocessing and built real-time Power BI dashboards.
-
-### 🔹 **Senior Software Engineer @ HCLSoftware** (Jul 2021 – Jul 2024)
-- Created intelligent energy-saving solutions for 4G/5G SON platforms, achieving millions in operational savings.
-- Designed and deployed microservices with CI/CD pipelines, performed rigorous TDD and root cause analysis for customer-facing systems.
-- Integrated SON-Flex APIs, Huawei 5G Infra tools, and optimized telecom performance using **Python**, **Docker**, **Kubernetes**, and **PostgreSQL**.
-
-### 🔹 **Junior Telecom Officer @ BSNL** (Nov 2017 – Aug 2019)
-- Automated device configurations and fault detection using **Python**, **pandas**, and **Paramiko**, improving uptime and boosting revenue by 25%.
-
-### 🔹 **Project Engineer @ Wipro** (Sep 2015 – Sep 2016)
-- Developed Flask-based internal dashboards for Outokumpu’s BI team, automating reporting and ETL pipelines, cutting costs by 20%.
+🌐 [Portfolio](https://sudh29-portfolio.pages.dev) · 📝 [Blog](https://liber-blogs.pages.dev/) · 🔗 [LinkedIn](https://linkedin.com/in/sudh29) · 📧 [Email](mailto:sudhanshuiet15@gmail.com)
 
 ---
 
-## 🎓 Education
+## 🚀 Featured Projects
 
-- **M.Tech. in Telecom Technology and Management**, Indian Institute of Technology, Delhi (2019 – 2021)
-- **B.Tech. (Hons.) in Electronics & Instrumentation**, Institute of Engineering and Technology, Lucknow (2011 – 2015)
+### 🏭 [Liber Content Factory](https://github.com/sudh29/liber_content_factory_system) · 🚧 In progress
+
+A reusable multi-agent content pipeline on **Google ADK** and **Gemini 2.5 Flash**, with a generate → critique loop, guardrails, and human-in-the-loop review in a React dashboard. Built as a Google × Kaggle AI Agents capstone. [▶ Video walkthrough](https://www.youtube.com/watch?v=iAzrd1AmMMg)
+
+```mermaid
+flowchart LR
+    P[Planner] --> D[Duplicate Detector] --> R[Ranker] --> S[Researcher] --> G[Generator]
+    G --> V{Validator}
+    V -- "revise (max 3)" --> G
+    V -- pass --> O["Format → Media → Publish"]
+```
+
+### 🎵 [Liber Music Player](https://community.obsidian.md/plugins/liber-music-player)
+
+An offline-first music player for **Obsidian** with synced lyrics and playlists, on desktop, Android, and iPad. [View code](https://github.com/sudh29/liber_music)
+
+- Incremental rescan of 2,000 tracks: **~18.5 s → under 40 ms**
+- **691 tests**, 98% line coverage
+- Forked from [TracingOrigins/obsidian-music-player-plugin](https://github.com/TracingOrigins/obsidian-music-player-plugin) and substantially rebuilt
+
+<a href="https://github.com/sudh29/liber_music"><img src="https://raw.githubusercontent.com/sudh29/liber_music/main/images/desktop.png" alt="Liber Music Player on desktop" width="800"></a>
+
+### 🌐 Live Apps
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://liber-ratings.pages.dev/"><img src="https://liber-ratings.pages.dev/og-ratings.png" alt="Liber Ratings preview"></a><br>
+      <b><a href="https://liber-ratings.pages.dev/">Liber Ratings</a></b><br>
+      Explore movies, TV series, novels, and video games by year in an animated, ball-based UI.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://liber-type.pages.dev/"><img src="https://liber-type.pages.dev/og-typing.png" alt="Liber Type preview"></a><br>
+      <b><a href="https://liber-type.pages.dev/">Liber Type</a></b><br>
+      A minimalist typing test with WPM, finger lessons, and real-time accuracy analytics.
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 🛠️ Tech Skills
+## ✍️ Writing
 
-- **Languages**: Python, C, C++, SQL, Mojo, Shell
-- **Frameworks**: FastAPI, Django, Flask
-- **Libraries**: NumPy, Pandas, Polars, OpenCV, Scikit-learn, TensorFlow
-- **Tools**: Docker, Podman, Git, Jira, Swagger, Postman, Bamboo
-- **Cloud & DevOps**: AWS (Lambda, CloudWatch), Kubernetes, CI/CD, Redis
-- **Web Tech**: HTML, CSS, JavaScript
-- **Specialties**: ML pipelines, RAG with LLMs, Data Extraction & Automation, Telecom SON Platforms
+[**Liber Blogs**](https://liber-blogs.pages.dev/) includes a 29-part series on Claude and agentic engineering: a study guide built largely on Anthropic's official courses.
 
 ---
 
-## 🏆 Achievements
+## 🛠️ Stack
 
-- **AIR 95 in GATE 2019 (IN)** — MHRD Scholarship Holder
-- Delivered projects that saved over **$2M in OPEX** and **increased efficiency by 80%**
-- Successfully led cross-functional teams of 20+ engineers and shipped enterprise-grade platforms
-
----
-
-## 🌱 What I'm Exploring
-
-- **Mojo language** for AI development
-- **Rust** for building safe, high-performance backend systems
-- Advanced Retrieval-Augmented Generation pipelines using **OpenAI**, **Ollama**, and **Azure**
-- Building reusable ML/data platforms with **FastAPI**, **Kubernetes**, and **CI/CD**
+- **AI:** Google ADK · Gemini · OpenAI · Ollama · RAG · Multi-agent systems
+- **Backend:** Python · FastAPI · Django · PostgreSQL · MongoDB · Redis
+- **Frontend:** React · TypeScript · Vite
+- **Infra:** AWS · Terraform · Docker · Kubernetes
+- **Exploring:** Rust · Mojo
 
 ---
 
-## 📫 Let’s Connect
+## 📈 Contribution Activity
 
-- 🌐 [GitHub](https://github.com/sudh29)
-- 🔗 [LinkedIn](https://linkedin.com/in/sudh29)
-- 📧 sudhanshuiet15@gmail.com
+[![Sudhanshu's contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=sudh29&theme=github-compact&area=true&hide_border=true)](https://github.com/sudh29)
+
+---
+
+## 💼 Background
+
+- **Jorie AI:** Assistant Manager, Technology | Staff Engineer – AI/Full Stack (2026 – present); Technical Lead (2024 – 2026)
+- **HCLSoftware:** Senior Software Engineer, 4G/5G SON (2021 – 2024)
+- **Earlier:** Full-Stack Engineer at BSNL; Project Engineer at Wipro
+- **Education:** M.Tech, IIT Delhi (GATE 2019 AIR 95) · B.Tech (Hons.), IET Lucknow
 
 ---
 
